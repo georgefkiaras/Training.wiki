@@ -1,5 +1,3 @@
-## The View
-
 ### Basic Elements
 These are the basic structural elements that compose the view.  All frameworks and controls ultimately emit these kind of structural elements and styling rules.
 
