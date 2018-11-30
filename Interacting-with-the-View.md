@@ -1,8 +1,11 @@
-
 ### Javascript Language
 Javascript is the programming language of HTML.
 * <a href="https://www.w3schools.com/js/default.asp">Javascript Language Reference</a>
 
+### JSON
+**J**ava**S**cript **O**bject **N**otation is the de-facto standard data interchange format of the modern internet.  It has largely replaced XML in most data-exchange applications.
+* <a href="https://www.w3schools.com/js/js_json_intro.asp">JSON Guide</a>
+ 
 ### Interactivity -- Traditional web development
 jQuery has been the de-facto standard for simple interactivity and HTML DOM manipulation.  It is still used today in some simpler contexts, and is often used as a companion library to more advanced frameworks such as AngularJS.
 * <a href="https://www.w3schools.com/jquery/default.asp">jQuery</a>
