@@ -15,7 +15,4 @@ These are the basic structural elements that compose the view.  All frameworks a
 ### Interactivity Advanced -- V2
 * <a href="https://www.w3schools.com/angular/default.asp">AngularJS (V1)</a>
 
-
-* <a href=""></a>
-* <a href=""></a>
-* <a href=""></a>
+<a href=""></a>
